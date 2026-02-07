@@ -200,5 +200,3 @@ The approach is directly applicable to any domain where reasoning must be defens
 
 **Author**: Sivaramakrishna Reddy  
 **Last Updated**: February 2026  
-#   R A G - R e g u l a t o r y - R e p o r t i n g - A s s i s t a n t  
- 
